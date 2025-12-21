@@ -1,16 +1,65 @@
-# React + Vite
+# 🐍 NeuroSnake
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**NeuroSnake** is a futuristic, cyberpunk-themed reimagining of the classic Snake game, infused with AI elements and a terminal-inspired aesthetic. Navigate through a high-entropy neural landscape, evolve your system, and outmaneuver an adversarial AI.
 
-Currently, two official plugins are available:
+![NeuroSnake Preview](https://via.placeholder.com/800x450?text=NeuroSnake+Game+Interface) *<!-- Replace with a real screenshot if available -->*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 The Concept
 
-## React Compiler
+In a world of decaying data and rising entropy, you control a **Neural Link** (the Snake). Your objective is to stabilize the system by consuming **Data Nodes** while avoiding collision with your own tail or the **Adversarial AI (A_X_09)**.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Key Features
 
-## Expanding the ESLint configuration
+- **Adversarial AI**: You're not alone. A_X_09 tracks data nodes and competes with you for resources.
+- **System Entropy**: Time is against you. Your synchronization level (HP) decays over time. Consume nodes to restore stability.
+- **Neural Evolution**: Gain data to increase your **Training Level**, which affects the speed and complexity of the simulation.
+- **CRT Terminal UI**: A vintage digital aesthetic featuring scanlines, CRT flicker, and a glitchy high-contrast interface.
+- **Neural Link Overlay**: Activate a specialized AI overlay to visualize data pathways across the grid.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technology Stack
+
+- **Framework**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+- **Animation**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Styling**: Custom CSS (Vanilla) with CRT/Cyberpunk post-processing effects.
+
+## 🎮 How to Play
+
+1.  **Navigate**: Use the **Arrow Keys** to control your Neural Link.
+2.  **Consume**: Collect the **Yellow Data Nodes** to score points and reduce entropy.
+3.  **Avoid**: Don't hit the walls (wrap-around is active!), your own tail, or the **Red Adversary**.
+4.  **Pause**: Press **Space** to halt the simulation.
+5.  **Toggle AI Link**: Use the `LINK_AI` button to toggle the visual simulation grid.
+
+## 🛠️ Installation & Setup
+
+Ensure you have [Node.js](https://nodejs.org/) installed on your system.
+
+1.  **Clone the repository**:
+    ```bash
+    git clone https://github.com/your-username/NeuroSnake.git
+    cd NeuroSnake
+    ```
+
+2.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server**:
+    ```bash
+    npm run dev
+    ```
+
+4.  **Build for production**:
+    ```bash
+    npm run build
+    ```
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+*“Maintaining sync... Data acquisition in progress... Avoid the adversary.”*
